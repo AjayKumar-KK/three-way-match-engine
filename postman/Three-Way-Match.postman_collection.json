@@ -1,0 +1,86 @@
+{
+  "info": {
+    "name": "Three-Way Match Engine",
+    "description": "Upload PO/GRN/Invoice documents, parse them with Gemini, and run a three-way match.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "8f1b2c0e-3a1b-4f1c-9b1d-2b3c4d5e6f70"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "poNumber", "value": "CI4PO05788" },
+    { "key": "documentId", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "Upload PO",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "po", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        },
+        "url": { "raw": "{{baseUrl}}/documents/upload", "host": ["{{baseUrl}}"], "path": ["documents", "upload"] },
+        "description": "Upload a PO PDF. Set the `file` form field to your PO file."
+      }
+    },
+    {
+      "name": "Upload GRN",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "grn", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        },
+        "url": { "raw": "{{baseUrl}}/documents/upload", "host": ["{{baseUrl}}"], "path": ["documents", "upload"] }
+      }
+    },
+    {
+      "name": "Upload Invoice",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            { "key": "documentType", "value": "invoice", "type": "text" },
+            { "key": "file", "type": "file", "src": "" }
+          ]
+        },
+        "url": { "raw": "{{baseUrl}}/documents/upload", "host": ["{{baseUrl}}"], "path": ["documents", "upload"] }
+      }
+    },
+    {
+      "name": "Get Document by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/documents/{{documentId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["documents", "{{documentId}}"]
+        },
+        "description": "Set the {{documentId}} collection variable from a previous upload response."
+      }
+    },
+    {
+      "name": "Get Match by PO number",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/match/{{poNumber}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["match", "{{poNumber}}"]
+        }
+      }
+    }
+  ]
+}

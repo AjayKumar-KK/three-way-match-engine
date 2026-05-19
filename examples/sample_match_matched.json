@@ -1,0 +1,26 @@
+{
+  "poNumber": "CI4PO05788",
+  "status": "matched",
+  "documents": {
+    "po": {
+      "_id": "66e3a1b2c4d5e6f7a8b9c001",
+      "poDate": "2026-03-17T00:00:00.000Z",
+      "vendorName": "M/s AFP",
+      "itemCount": 10
+    },
+    "grns": [
+      { "_id": "66e3a1b2c4d5e6f7a8b9c010", "grnNumber": "CI4000020234", "grnDate": "2026-03-24T00:00:00.000Z", "itemCount": 10 }
+    ],
+    "invoices": [
+      { "_id": "66e3a1b2c4d5e6f7a8b9c020", "invoiceNumber": "IN25MH2504251", "invoiceDate": "2026-03-17T00:00:00.000Z", "itemCount": 10 }
+    ]
+  },
+  "items": [
+    { "key": "code:11423", "itemCode": "11423", "description": "psm Cheesy Spicy Veg Momos 24 Pieces", "poQty": 50, "grnQty": 50, "invoiceQty": 50, "status": "matched", "reasons": [] },
+    { "key": "code:11797", "itemCode": "11797", "description": "Meatigo Hot Wings 250g", "poQty": 75, "grnQty": 75, "invoiceQty": 75, "status": "matched", "reasons": [] },
+    { "key": "code:33390", "itemCode": "33390", "description": "psm Chicken Seekh Kebab 500g", "poQty": 272, "grnQty": 272, "invoiceQty": 272, "status": "matched", "reasons": [] },
+    { "key": "code:398656", "itemCode": "398656", "description": "Meatigo Chicken Drumsticks 450g", "poQty": 270, "grnQty": 270, "invoiceQty": 270, "status": "matched", "reasons": [] }
+  ],
+  "mismatches": [],
+  "checkedAt": "2026-05-19T12:34:56.000Z"
+}

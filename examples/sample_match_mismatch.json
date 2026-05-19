@@ -1,0 +1,57 @@
+{
+  "poNumber": "CI4PO05788",
+  "status": "mismatch",
+  "documents": {
+    "po": {
+      "_id": "66e3a1b2c4d5e6f7a8b9c001",
+      "poDate": "2026-03-17T00:00:00.000Z",
+      "vendorName": "M/s AFP",
+      "itemCount": 10
+    },
+    "grns": [
+      { "_id": "66e3a1b2c4d5e6f7a8b9c010", "grnNumber": "CI4000020234", "grnDate": "2026-03-24T00:00:00.000Z", "itemCount": 10 }
+    ],
+    "invoices": [
+      { "_id": "66e3a1b2c4d5e6f7a8b9c020", "invoiceNumber": "IN25MH2504251", "invoiceDate": "2026-03-24T00:00:00.000Z", "itemCount": 11 }
+    ]
+  },
+  "items": [
+    { "key": "code:11423", "itemCode": "11423", "description": "psm Cheesy Spicy Veg Momos 24 Pieces", "poQty": 50, "grnQty": 50, "invoiceQty": 50, "status": "matched", "reasons": [] },
+    { "key": "code:18003", "itemCode": "18003", "description": "Meatigo Chicken Curry Cut Skinless Frozen 450g", "poQty": 120, "grnQty": 30, "invoiceQty": 30, "status": "matched", "reasons": [] },
+    { "key": "code:18004", "itemCode": "18004", "description": "Meatigo Chicken Boneless Breast Frozen 450g", "poQty": 540, "grnQty": 30, "invoiceQty": 600, "status": "mismatch", "reasons": ["invoice_qty_exceeds_po_qty", "invoice_qty_exceeds_grn_qty"] },
+    { "key": "code:99999", "itemCode": "99999", "description": "Mystery Item not on PO", "poQty": 0, "grnQty": 0, "invoiceQty": 5, "status": "mismatch", "reasons": ["item_missing_in_po"] }
+  ],
+  "mismatches": [
+    {
+      "reason": "invoice_date_after_po_date",
+      "invoiceNumber": "IN25MH2504251",
+      "invoiceDate": "2026-03-24T00:00:00.000Z",
+      "poDate": "2026-03-17T00:00:00.000Z"
+    },
+    {
+      "reason": "invoice_qty_exceeds_po_qty",
+      "itemKey": "code:18004",
+      "itemCode": "18004",
+      "poQty": 540,
+      "grnQty": 30,
+      "invoiceQty": 600
+    },
+    {
+      "reason": "invoice_qty_exceeds_grn_qty",
+      "itemKey": "code:18004",
+      "itemCode": "18004",
+      "poQty": 540,
+      "grnQty": 30,
+      "invoiceQty": 600
+    },
+    {
+      "reason": "item_missing_in_po",
+      "itemKey": "code:99999",
+      "itemCode": "99999",
+      "poQty": 0,
+      "grnQty": 0,
+      "invoiceQty": 5
+    }
+  ],
+  "checkedAt": "2026-05-19T12:34:56.000Z"
+}

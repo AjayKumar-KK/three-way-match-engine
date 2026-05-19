@@ -1,0 +1,17 @@
+{
+  "poNumber": "CI4PO05788",
+  "poDate": "2026-03-17",
+  "vendorName": "M/s AFP",
+  "items": [
+    { "itemCode": "11423", "description": "psm Cheesy Spicy Veg Momos 24 Pieces", "quantity": 50, "unitPrice": 220.762, "hsnCode": "19022010" },
+    { "itemCode": "11797", "description": "Meatigo Hot Wings 250g", "quantity": 75, "unitPrice": 126.667, "hsnCode": "02071400" },
+    { "itemCode": "18003", "description": "Meatigo Chicken Curry Cut Skinless Frozen 450g", "quantity": 120, "unitPrice": 141.143, "hsnCode": "02071300" },
+    { "itemCode": "18004", "description": "Meatigo Chicken Boneless Breast Frozen 450g", "quantity": 540, "unitPrice": 199.048, "hsnCode": "02071300" },
+    { "itemCode": "253430", "description": "psm Pork Salami 200g", "quantity": 75, "unitPrice": 188.190, "hsnCode": "16010000" },
+    { "itemCode": "33390", "description": "psm Chicken Seekh Kebab 500g", "quantity": 272, "unitPrice": 228.000, "hsnCode": "16010000" },
+    { "itemCode": "398656", "description": "Meatigo Chicken Drumsticks 450g", "quantity": 270, "unitPrice": 188.190, "hsnCode": "02071400" },
+    { "itemCode": "432518", "description": "Meatigo Chicken Kheema 450g", "quantity": 360, "unitPrice": 199.048, "hsnCode": "02071400" },
+    { "itemCode": "4459", "description": "psm Original Chicken Momos 24 Pieces", "quantity": 475, "unitPrice": 220.762, "hsnCode": "21069099" },
+    { "itemCode": "4694", "description": "psm Original Chicken Momos 10 Pieces", "quantity": 450, "unitPrice": 133.905, "hsnCode": "21069099" }
+  ]
+}
