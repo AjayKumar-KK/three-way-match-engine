@@ -278,26 +278,6 @@ Returns:
 
 ---
 
-# Example Parsed JSON Output
-
-```json
-{
-  "documentType": "grn",
-  "grnNumber": "GRN9087",
-  "poNumber": "PO12345",
-  "grnDate": "2026-05-20",
-  "items": [
-    {
-      "itemCode": "LP1001",
-      "description": "Laptop",
-      "receivedQuantity": 10
-    }
-  ]
-}
-```
-
----
-
 # Example Outputs
 
 ## Parsed JSON Output
